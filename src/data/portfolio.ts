@@ -44,7 +44,7 @@ export interface OtherProject {
 export const projects: Project[] = [
 	{
 		id: "project-5",
-		name: "Bitig Flow | Document Sharing & Analytics Platform",
+		name: "Bitig Flow",
 		tags: [
 			"TypeScript",
 			"TanStack Start",
@@ -59,7 +59,7 @@ export const projects: Project[] = [
 			"Docker",
 		],
 		description:
-			"Full-stack document sharing app where teams share files through secure links and see how visitors read them. DocSend / Papermark alternative.",
+			"Full-stack document sharing and analytics app. Teams share files through secure links and see how visitors read them. DocSend / Papermark alternative.",
 		details: [
 			"Write markdown in the app or upload PDFs and images, then share one document or a group of documents through a link",
 			"Each link has its own access rules: public, password, email, or email verified with a one-time code",
@@ -75,7 +75,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: "project-4",
-		name: "Automated Price Tracking Platform",
+		name: "Automated price tracking platform",
 		tags: [
 			"TypeScript",
 			"Turborepo",
@@ -101,9 +101,9 @@ export const projects: Project[] = [
 			"Daily EUR-based FX rates fetched via BullMQ workers; all prices normalized to EUR for cross-country comparison",
 			"Pack-size normalization via per-item factors and per-site price divisors for fair cross-market comparisons",
 			"Four apps in one monorepo: internal API + admin dashboard, and a public API + storefront for product price comparison",
-			"Recharts-powered line and bar charts on the public frontend for visualizing lowest price over time per country",
+			"Recharts line and bar charts on the public frontend showing the lowest price over time per country",
 			"Bull Board UI for monitoring and managing scheduled scraping and exchange rate jobs",
-			"Better Auth for admin authentication; public API is fully read-only with no auth required",
+			"Better Auth for admin authentication; the public API is read-only and needs no auth",
 			"Drizzle ORM for type-safe PostgreSQL queries; Redis for BullMQ job queues and API response caching",
 			"Full-text search with Typesense (Elasticsearch / Algolia alternative) on the admin dashboard",
 			"Sentry for error tracking and log monitoring",
@@ -114,7 +114,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: "project-1",
-		name: "Social Media Platform",
+		name: "Social media platform",
 		tags: [
 			"TypeScript",
 			"Turborepo",
@@ -141,14 +141,14 @@ export const projects: Project[] = [
 			"End-to-end type-safe tRPC-like API client; generated from the backend app type (elysiajs/eden)",
 			"Drizzle ORM for type-safe SQL with PostgreSQL",
 			"Redis caching for profiles, block lists, settings and session storage",
-			"Fully containerized with Docker Compose. Multi-stage builds using Turborepo prune",
+			"Containerized with Docker Compose, with multi-stage builds using Turborepo prune",
 		],
 		githubUrl: "https://github.com/yalcincanulus/social",
 		liveUrl: "https://social.ulus.uk/",
 	},
 	{
 		id: "project-2",
-		name: "Messaging App",
+		name: "Messaging app",
 		tags: [
 			"TypeScript",
 			"Node.js",
@@ -176,7 +176,7 @@ export const projects: Project[] = [
 	},
 	{
 		id: "project-3",
-		name: "Blog Platform",
+		name: "Blog platform",
 		tags: [
 			"TypeScript",
 			"JavaScript",
@@ -188,9 +188,9 @@ export const projects: Project[] = [
 			"Docker",
 		],
 		description:
-			"Blog platform with a REST API, public-facing blog, and an admin CMS. Three separate apps.",
+			"Blog platform made of three separate apps: a REST API, a public blog, and an admin CMS.",
 		details: [
-			"CRUD operations for blog posts and comments across three apps (API + CMS + public blog)",
+			"CRUD for blog posts and comments across the three apps",
 			"JWT authentication and role-based access control (admin/user)",
 			"Server settings to toggle comment creation and user signups at runtime",
 			"Both frontends built with React, TanStack Router, TanStack Query, and Zod",
@@ -219,7 +219,7 @@ export const otherProjects: OtherProject[] = [
 			"Docker",
 		],
 		description:
-			"Synthesizer in the browser, built for learning synthesis by playing. Sounds are patched by dragging cables in a signal-flow view.",
+			"Synthesizer in the browser, built for learning synthesis by playing. You patch sounds by dragging cables in a signal-flow view.",
 		details: [
 			"Two oscillators, two filters, four envelopes, three LFOs, and an 8-route mod matrix",
 			"Eight effects, a drum kit with a 16-step sequencer, and a 3D wavetable view",
@@ -231,7 +231,7 @@ export const otherProjects: OtherProject[] = [
 		liveUrl: "https://synth.ulus.uk/",
 	},
 	{
-		name: "Multiplayer Location Guessing Game",
+		name: "Multiplayer location guessing game",
 		tags: [
 			"TypeScript",
 			"Bun",
@@ -240,7 +240,7 @@ export const otherProjects: OtherProject[] = [
 			"BullMQ",
 			"D3.js",
 			"Docker",
-			"2000+ games played",
+			"2,000+ games played",
 		],
 		description:
 			"Multiplayer location guessing game played inside Discord. Hosts share a Google Maps link and a screenshot; players race to guess the country in chat.",
@@ -254,7 +254,7 @@ export const otherProjects: OtherProject[] = [
 			"PostgreSQL with Drizzle ORM for stats, Redis for live game state, and BullMQ for scheduled jobs",
 			"Admin tools for collusion review and a test mode that does not affect real stats",
 			"Compiled to a single Bun binary and deployed with Docker Compose",
-			"Over 2000 games played and 35.000+ guesses made by players",
+			"Over 2,000 games played and 35,000+ guesses made by players",
 		],
 		githubUrl: "https://github.com/yalcincanulus/location-guessing-game",
 	},

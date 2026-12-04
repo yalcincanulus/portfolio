@@ -3,7 +3,6 @@ import ImageCarousel from "./ImageCarousel.astro";
 import TagBadge from "./TagBadge.astro";
 
 interface Props {
-	number: number;
 	name: string;
 	tags: string[];
 	description: string;
@@ -15,7 +14,6 @@ interface Props {
 }
 
 const {
-	number,
 	name,
 	tags,
 	description,
@@ -30,7 +28,7 @@ const arrowIcon = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" s
 ---
 
 <article class="project">
-	<h3 class="project__name"><span class="mark">{String(number).padStart(2, "0")}</span> {name}</h3>
+	<h3 class="project__name">{name}</h3>
 	<p class="project__description">{description}</p>
 
 	<dl class="project__meta">

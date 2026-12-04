@@ -170,11 +170,12 @@ const hasImages = images.length > 0;
 		border-radius: 50%;
 		background-color: rgba(255, 255, 255, 0.9);
 		color: #4c4f69;
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+		border: 1px solid rgb(0 0 0 / 0.1);
+		box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
 		opacity: 0;
 		transition:
-			opacity 0.2s ease,
-			background-color 0.2s ease;
+			opacity 150ms ease-out,
+			background-color 150ms ease-out;
 	}
 
 	.carousel:hover .carousel__btn,
@@ -227,8 +228,8 @@ const hasImages = images.length > 0;
 		background-color: rgba(255, 255, 255, 0.5);
 		box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
 		transition:
-			background-color 0.2s ease,
-			width 0.2s ease;
+			background-color 150ms ease-out,
+			width 150ms ease-out;
 		pointer-events: none;
 	}
 

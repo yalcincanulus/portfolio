@@ -60,7 +60,6 @@ const projectImages = Object.entries(screenshotModules).reduce<
 			<div class="projects__list">
 				{projects.map((project, i) => (
 					<ProjectCard
-						number={i + 1}
 						name={project.name}
 						tags={project.tags}
 						description={project.description}
@@ -94,7 +93,7 @@ const projectImages = Object.entries(screenshotModules).reduce<
 	}
 
 	.projects__list {
-		margin-top: 3.5rem;
+		margin-top: 2.5rem;
 	}
 
 	#other-projects {
